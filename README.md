@@ -39,9 +39,9 @@ flowchart LR
     D --> E[🔒 Ransomware encrypts<br/>critical files]
     E --> F[💬 Ransom note shown]
     F --> G[🛑 Operations shut down]
-    style A fill:#fff3cd,stroke:#cc9900
-    style E fill:#ffcccc,stroke:#cc0000
-    style G fill:#ffcccc,stroke:#cc0000
+    style A fill:#fff3cd,stroke:#cc9900,color:#000
+    style E fill:#ffcccc,stroke:#cc0000,color:#000
+    style G fill:#ffcccc,stroke:#cc0000,color:#000
 ```
 
 ### 🧾 The 5 W's
