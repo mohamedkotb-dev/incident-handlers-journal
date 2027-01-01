@@ -16,6 +16,9 @@ Why a journal? In incident response, **if it isn't documented, it didn't happen*
 | # | Incident | Date | Type |
 |---|----------|------|------|
 | [001](#entry-001-healthcare-phishing--ransomware-incident) | Healthcare clinic: phishing leads to ransomware | Dec 27, 2026 | Ransomware |
+| 002 | Financial services: phishing with a malicious attachment (bfsvc.exe) | Jan 1, 2027 | Phishing / Malware |
+| 003 | Suricata IDS: signature analysis (lab) | Jan 1, 2027 | Tool documentation |
+| 004 | Packet capture with tcpdump / Wireshark (lab) | Jan 1, 2027 | Tool documentation |
 
 ---
 
